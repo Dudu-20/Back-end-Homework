@@ -1,0 +1,14 @@
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\bin\Debug\net8.0\Homework1_WK5.exe
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\bin\Debug\net8.0\Homework1_WK5.deps.json
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\bin\Debug\net8.0\Homework1_WK5.runtimeconfig.json
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\bin\Debug\net8.0\Homework1_WK5.dll
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\bin\Debug\net8.0\Homework1_WK5.pdb
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.AssemblyInfoInputs.cache
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.AssemblyInfo.cs
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.csproj.CoreCompileInputs.cache
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.dll
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\refint\Homework1_WK5.dll
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.pdb
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\Homework1_WK5.genruntimeconfig.cache
+C:\Users\megre\source\repos\Homework1_WK5\Homework1_WK5\obj\Debug\net8.0\ref\Homework1_WK5.dll
